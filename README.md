@@ -110,17 +110,11 @@ Model Context Protocol servers that expose the API to agents.
 
 - [3vjia-technology-mcp.yml](https://apis.io/servers/3vjia-technology/3vjia-technology-mcp-yml/)
 
-#### Agentic access (1)
-
-Which operations an agent can call, which act, and which need a human in the loop.
-
-- [3Vjia Technology Agentic Access](https://apis.io/agentic-access/3vjia-technology/3vjia-technology-agentic-access/)
-
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [3Vjia Technology Open Platform Overlay](https://apis.io/overlays/3vjia-technology/3vjia-technology-open-platform-overlay/)
+- [3vjia Technology Open Platform Overlay](https://apis.io/overlays/3vjia-technology/3vjia-technology-open-platform-overlay/)
 
 #### Governance rules (1)
 
@@ -132,28 +126,34 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [3Vjia Technology Authentication](https://apis.io/security/3vjia-technology/3vjia-technology-authentication/)
-- [3Vjia Technology Domain Security](https://apis.io/security/3vjia-technology/3vjia-technology-domain-security/)
-- [3Vjia Technology Trust Center](https://apis.io/security/3vjia-technology/3vjia-technology-trust-center/)
-- [3Vjia Technology Vulnerability Disclosure](https://apis.io/security/3vjia-technology/3vjia-technology-vulnerability-disclosure/)
+- [3vjia Technology Authentication](https://apis.io/security/3vjia-technology/3vjia-technology-authentication/)
+- [3vjia Technology Domain Security](https://apis.io/security/3vjia-technology/3vjia-technology-domain-security/)
+- [3vjia Technology Trust Center](https://apis.io/security/3vjia-technology/3vjia-technology-trust-center/)
+- [3vjia Technology Vulnerability Disclosure](https://apis.io/security/3vjia-technology/3vjia-technology-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [3Vjia Technology Scopes](https://apis.io/scopes/3vjia-technology/3vjia-technology-scopes/)
+- [3vjia Technology Scopes](https://apis.io/scopes/3vjia-technology/3vjia-technology-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [3Vjia Technology Plans Pricing](https://apis.io/plans/3vjia-technology/3vjia-technology-plans-pricing/)
+- [3vjia Technology Plans Pricing](https://apis.io/plans/3vjia-technology/3vjia-technology-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [3Vjia Technology Rate Limits](https://apis.io/rate-limits/3vjia-technology/3vjia-technology-rate-limits/)
+- [3vjia Technology Rate Limits](https://apis.io/rate-limits/3vjia-technology/3vjia-technology-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [3vjia Technology Finops](https://apis.io/finops/3vjia-technology/3vjia-technology-finops/)
 
 ## Where to find this API
 
@@ -171,18 +171,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.4** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 55.4 |
-| Contract governance | 4.5 |
-| Operational transparency | 23.7 |
+| Contract governance | 18.2 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 49.4 |
-| Access clarity | 65.8 |
+| Access clarity | 63.8 |
 
-**Agent readiness 36.1** — agent-ready
+**Agent readiness 35.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,8 +207,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/3vjia-technology/](https://apis.io/providers/3vjia-technology/).
 
