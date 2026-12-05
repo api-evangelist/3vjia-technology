@@ -1,0 +1,260 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://mall.3vjia.com/
+sources:
+- https://mall.3vjia.com/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: 'Chinese home-design SaaS pricing page: subscription tiers plus add-on credit packs (创点), render
+  vouchers, and training courses. No API pricing stated.'
+plan_count: 15
+currency: CNY
+plans:
+- name: 免费版
+  price_text: ￥ 0 /月
+  price: 0
+  currency: CNY
+  period: month
+  unit: 账号
+  included_quota: 5创点/试用，最多可AI生图25张、或AI生模2个、或AI生视频1个；AI布局（5次/天）；3D云设计全模块；CAD快设计插件；个人库容500个；标清不限量
+- name: 标准版
+  price_text: ￥ 58 / 1个月
+  price: 58
+  currency: CNY
+  period: month
+  unit: 账号
+  included_quota: 6创点/月，最多可AI生图30张、或AI生模3个、或AI生视频1个；AI布局（10次/天）；个人库容不限量；最高超清效果图、4K全景图渲染
+- name: 加强版
+  price_text: ￥ 128 / 1个月
+  price: 128
+  currency: CNY
+  period: month
+  unit: 账号
+  included_quota: 12创点/月，最多可AI生图60张、或AI生模6个、或AI生视频2个；AI布局（20次/天）；最高4K效果图、6K全景图渲染
+- name: 专业版
+  price_text: ￥ 2999 / 1年
+  price: 2999
+  currency: CNY
+  period: year
+  unit: 账号
+  included_quota: 20创点/月，最多可AI生图100张、或AI生模10个、或AI生视频3个；AI布局（不限量）；最高8K效果图、16K全景图渲染；建E网VIP会员（赠送）
+- name: 25创点
+  price_text: ￥ 25 /起
+  price: 25
+  currency: CNY
+  period: one-time
+  unit: 创点包
+  included_quota: 25创点
+- name: 50创点
+  price_text: ￥ 50 /起
+  price: 50
+  currency: CNY
+  period: one-time
+  unit: 创点包
+  included_quota: 50创点
+- name: 100创点
+  price_text: ￥ 100 /起
+  price: 100
+  currency: CNY
+  period: one-time
+  unit: 创点包
+  included_quota: 100创点
+- name: 标准效果图渲染券
+  price_text: ￥ 15 /起
+  price: 15
+  currency: CNY
+  period: one-time
+  unit: 渲染券
+  included_quota: 效果图标准超清/4K/8K渲染
+- name: 标准全景图渲染券
+  price_text: ￥ 15 /起
+  price: 15
+  currency: CNY
+  period: one-time
+  unit: 渲染券
+  included_quota: 全景图标准4K/6K/16K渲染
+- name: 神笔视频渲染券
+  price_text: ￥ 2.5 /起
+  price: 2.5
+  currency: CNY
+  period: one-time
+  unit: 渲染券
+  included_quota: 视频动画标清/高清/超清/2K/4K渲染（限时促销，原￥10）
+- name: 影视效果图渲染券
+  price_text: ￥ 45 /起
+  price: 45
+  currency: CNY
+  period: one-time
+  unit: 渲染券
+  included_quota: 影视4K/8K效果图（VIP专属券）
+- name: 影视全景图渲染券
+  price_text: ￥ 60 /起
+  price: 60
+  currency: CNY
+  period: one-time
+  unit: 渲染券
+  included_quota: 影视6K全景图（VIP 专属券）
+- name: 基础课程
+  price_text: ￥ 3000 /起
+  price: 3000
+  currency: CNY
+  period: one-time
+  unit: 课程
+  included_quota: 软件新手入门课程，1天2个课时，线上/线下
+- name: 中阶课程
+  price_text: ￥ 4000 /起
+  price: 4000
+  currency: CNY
+  period: one-time
+  unit: 课程
+  included_quota: 软件技能进阶课程
+- name: 高阶课程
+  price_text: ￥ 6000 /起
+  price: 6000
+  currency: CNY
+  period: one-time
+  unit: 课程
+  included_quota: 设计专业高阶课程
+rate_limit_statements:
+- AI布局（5次/天）
+- AI布局（10次/天）
+- AI布局（20次/天）
+- AI布局（不限量）
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - free
+  - subscription
+  units: []
+  plans:
+  - name: 免费版
+    access: other
+    model: free
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: 标准版
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: 加强版
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: 专业版
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - year
+  - name: 25创点
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 50创点
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 100创点
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 标准效果图渲染券
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 标准全景图渲染券
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 神笔视频渲染券
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 影视效果图渲染券
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 影视全景图渲染券
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 基础课程
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 中阶课程
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 高阶课程
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
