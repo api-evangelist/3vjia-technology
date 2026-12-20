@@ -59,6 +59,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -123,6 +126,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/3vjia-technology-lifecycle.yml:
@@ -200,9 +206,66 @@ artifacts:
   openapi/_original/3vjia-technology-open-platform-openapi.yml:
     method: derived
     evidence: declared in the artifact
+  overlays/3vjia-technology-3d-show-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-3vjia-ai-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-accounts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-aimes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-asset-management-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-authorization-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-cad-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-chuangdian-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-common-services-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-dedicated-services-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-design-schemes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-dms-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-dreamer-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-floor-plans-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-light-design-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-mos-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/3vjia-technology-open-platform-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/3vjia-technology-products-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-quotation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/3vjia-technology-xuanchi-ai-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/3vjia-technology-packages.yml:
     method: searched
     evidence: declared in the artifact
